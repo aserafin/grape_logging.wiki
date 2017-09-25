@@ -1,3 +1,3 @@
 # Articles
 
-* [Preventing GrapeLogging from handling exceptions before Grape.]()
+* [Logging Errors Effectively](../Logging-Errors-Effectively)
