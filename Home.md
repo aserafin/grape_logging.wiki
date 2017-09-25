@@ -1,1 +1,3 @@
-Welcome to the grape_logging wiki!
+# Articles
+
+* [Preventing GrapeLogging from handling exceptions before Grape.]()
